@@ -1,0 +1,20 @@
+{
+  "frontend/src/App.tsx": "Main application component that sets up TanStack Router with routes for the landing page and case study pages, wrapped in QueryClientProvider for React Query state management.",
+  "frontend/src/pages/LandingPage.tsx": "Single-page landing layout that renders all sections in order: Hero, Trust, Services, Featured Projects, Why Webquix, Testimonials, CTA, Contact, and Footer.",
+  "frontend/src/pages/CaseStudyPage.tsx": "Dynamic case study detail page that loads project data by slug and displays overview, problem, solution, features, outcomes with desktop/mobile mockups, and navigation back to home.",
+  "frontend/src/components/sections/HeroSection.tsx": "Above-the-fold hero section with headline, subheadline, two CTA buttons, and animated gradient background using the generated hero image asset.",
+  "frontend/src/components/sections/TrustSection.tsx": "Trust section displaying the trust line and placeholder logos from the generated trust logos asset.",
+  "frontend/src/components/sections/ServicesSection.tsx": "Services section with 6 service cards (Website Development, SEO, Digital Marketing, Social Media, UI/UX, Maintenance) each with icons and descriptions in a responsive grid.",
+  "frontend/src/components/sections/FeaturedProjectsSection.tsx": "Portfolio grid displaying 5-6 project cards with name, industry, description, and \"Concept Project\" badges; cards navigate to case study pages on click.",
+  "frontend/src/components/sections/WhyWebquixSection.tsx": "Why Webquix section highlighting 5 key differentiators (Business-first, Clean & Fast, SEO-ready, Transparent, Long-term growth) in card format.",
+  "frontend/src/components/sections/TestimonialsSection.tsx": "Testimonials section with 3 clean testimonial cards showing realistic placeholder quotes, names, roles, and companies.",
+  "frontend/src/components/sections/CtaSection.tsx": "Call-to-action section with headline and button that scrolls to the contact form.",
+  "frontend/src/components/sections/ContactSection.tsx": "Contact section with form (Name, Email, Project Type, Message), validation, backend submission, success/error states, and contact information (Email, WhatsApp, Location).",
+  "frontend/src/components/sections/FooterSection.tsx": "Footer with Webquix description, quick links, services list, social media icons, and caffeine.ai attribution.",
+  "frontend/src/content/caseStudies.ts": "Static data source for 6 case studies (3 real, 3 concept) with all required fields: overview, problem, solution, features, outcomes, and results metrics.",
+  "frontend/src/hooks/useSubmitContactForm.ts": "React Query mutation hook that submits contact form data to the backend canister and invalidates the contact submissions query on success.",
+  "frontend/src/hooks/useRevealOnScroll.ts": "Custom hook using IntersectionObserver to trigger reveal animations when elements scroll into view.",
+  "frontend/src/utils/scrollToSection.ts": "Utility function for smooth scrolling to section IDs with offset handling.",
+  "frontend/src/index.css": "Global styles with OKLCH color system for dark navy/black base, white secondary, and electric blue accent; includes smooth scroll behavior and gradient animation.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending theme with custom colors (dark premium tech palette), Inter font family, and custom animations."
+}

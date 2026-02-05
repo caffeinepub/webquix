@@ -1,0 +1,183 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Build a modern, high-conversion, premium-tech portfolio website for the web agency \"Webquix\" with defined brand styling, full responsive structure, portfolio + case studies, services, testimonials, and conversion-focused CTAs.",
+  "architectural_notes": [
+    "Mobile-first, responsive layout required across all sections.",
+    "SEO-friendly structure and performance (fast loading) are explicit non-functional requirements.",
+    "Portfolio cards must route to dedicated case study detail pages."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Abstract premium-tech hero background with dark navy/black base and electric-blue gradient accents (webquix-hero-bg.dim_2400x1350.png)\n- Set of 6 minimal abstract monochrome brand-like logo marks on transparent background (webquix-trust-logos.dim_1600x320.png)\n- Desktop website mockup frame on dark background (webquix-mockup-desktop.dim_1600x1000.png)\n- Mobile phone website mockup frame on dark background (webquix-mockup-mobile.dim_900x1600.png)",
+  "existing_features": [
+    {
+      "id": "feature-implement-a-modern-premium-tech-visual-system-for-the-webquix-website-using-a-dark-navy-black-base-white-secondary-and-an-electric-blue-or-gradient-blue-accent-apply-bold-modern-sans-serif-headings-readable-body-text-and-strong-typographic-hierarchy-consistently-across-all-sections",
+      "title": "Implement a modern, premium-tech visual system for the Webquix website using a dark navy/black base, white secondary, and an electric blue (or gradient blue) accent; apply bold modern sans-serif headings, readable body text, and strong typographic hierarchy consistently across all sections.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-one-page-landing-layout-with-smooth-scroll-navigation-between-sections-in-this-order-hero-trust-services-featured-projects-why-webquix-testimonials-cta-contact-footer",
+      "title": "Build the one-page landing layout with smooth-scroll navigation between sections in this order: Hero, Trust, Services, Featured Projects, Why Webquix, Testimonials, CTA, Contact, Footer.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-the-hero-section-above-the-fold-with-the-exact-headline-and-subheadline-provided-two-cta-buttons-labeled-view-our-work-and-get-free-consultation-and-a-subtle-animated-gradient-or-abstract-tech-background",
+      "title": "Create the Hero section above the fold with the exact headline and subheadline provided, two CTA buttons labeled \"View Our Work\" and \"Get Free Consultation\", and a subtle animated gradient or abstract tech background.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-trust-section-with-the-exact-line-trusted-by-startups-creators-and-growing-businesses-and-display-a-row-grid-of-minimal-placeholder-logos-abstract-marks",
+      "title": "Add a Trust section with the exact line \"Trusted by startups, creators, and growing businesses\" and display a row/grid of minimal placeholder logos (abstract marks).",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-services-section-containing-exactly-6-service-cards-with-an-icon-and-a-short-description-for-each-website-development-seo-optimization-digital-marketing-social-media-marketing-ui-ux-design-website-maintenance-support",
+      "title": "Implement the Services section containing exactly 6 service cards with an icon and a short description for each: Website Development, SEO Optimization, Digital Marketing, Social Media Marketing, UI/UX Design, Website Maintenance & Support.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-featured-projects-portfolio-section-with-a-grid-of-5-6-project-cards-each-card-must-show-project-name-industry-and-a-result-focused-description-demo-projects-must-be-clearly-labeled-concept-project-clicking-a-card-must-route-to-a-detailed-case-study-page-for-that-project",
+      "title": "Create a Featured Projects / Portfolio section with a grid of 5–6 project cards. Each card must show project name, industry, and a result-focused description; demo projects must be clearly labeled \"Concept Project\". Clicking a card must route to a detailed case study page for that project.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-reusable-case-study-page-template-that-includes-project-overview-client-problem-webquix-solution-key-features-outcome-results-business-focused-and-desktop-mobile-mockups",
+      "title": "Implement a reusable Case Study page template that includes: Project overview, Client problem, Webquix solution, Key features, Outcome/results (business-focused), and desktop & mobile mockups.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-why-webquix-section-that-highlights-business-first-approach-clean-fast-websites-seo-ready-structure-transparent-communication-and-long-term-growth-mindset",
+      "title": "Add a \"Why Webquix\" section that highlights: Business-first approach, Clean & fast websites, SEO-ready structure, Transparent communication, and Long-term growth mindset.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-testimonials-section-with-clean-testimonial-cards-using-realistic-placeholder-testimonials",
+      "title": "Add a Testimonials section with clean testimonial cards using realistic placeholder testimonials.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-call-to-action-section-with-the-exact-headline-let-s-build-something-that-works-for-your-business-and-a-cta-button-labeled-book-a-free-strategy-call-that-routes-scrolls-to-the-contact-form",
+      "title": "Add a Call To Action section with the exact headline \"Let’s Build Something That Works for Your Business\" and a CTA button labeled \"Book a Free Strategy Call\" that routes/scrolls to the contact form.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-contact-section-with-a-simple-form-containing-fields-name-email-project-type-and-message-include-an-email-cta-and-a-whatsapp-cta-display-location-as-india-and-indicate-remote-services-worldwide",
+      "title": "Implement the Contact section with a simple form containing fields Name, Email, Project Type, and Message; include an Email CTA and a WhatsApp CTA; display location as India and indicate remote services worldwide.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-wire-the-contact-form-submission-to-the-backend-canister-to-store-contact-submissions-name-email-project-type-message-timestamp-and-return-a-success-error-response-to-the-frontend",
+      "title": "Wire the Contact form submission to the backend canister to store contact submissions (Name, Email, Project Type, Message, timestamp) and return a success/error response to the frontend.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-footer-containing-short-webquix-brand-description-quick-links-services-list-and-social-media-icons",
+      "title": "Add a Footer containing: short Webquix brand description, quick links, services list, and social media icons.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-site-wide-design-requirements-fully-responsive-mobile-first-subtle-animations-e-g-section-reveal-hover-states-smooth-scrolling-fast-loading-and-seo-friendly-semantic-structure",
+      "title": "Apply site-wide design requirements: fully responsive (mobile-first), subtle animations (e.g., section reveal/hover states), smooth scrolling, fast loading, and SEO-friendly semantic structure.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-and-render-the-required-generated-static-images-hero-abstract-background-trust-logos-and-device-mockups-from-frontend-public-assets-generated-and-use-them-in-the-hero-trust-and-case-study-pages-respectively",
+      "title": "Add and render the required generated static images (hero abstract background, trust logos, and device mockups) from frontend/public/assets/generated and use them in the Hero, Trust, and Case Study pages respectively.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Implement full landing page structure for Webquix (Hero, Trust, Services, Portfolio, Why Webquix, Testimonials, CTA, Contact, Footer) with premium tech visual style",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Add Featured Projects/Portfolio grid (5–6 cards) with project name, industry, result-focused description, and \"Concept Project\" labeling for demo items",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Create case study page template and routing from portfolio cards (overview, problem, solution, key features, outcomes/results, desktop & mobile mockups)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Build Services section with 6 service cards, icons, and short descriptions (Dev, SEO, Digital Marketing, Social Media, UI/UX, Maintenance)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Add conversion-focused CTAs and contact options: contact form (Name, Email, Project Type, Message), plus Email and WhatsApp CTA; location India (remote worldwide)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Apply brand system: dark navy/black + white with electric/gradient blue accent; bold modern sans headings, readable body, strong hierarchy; subtle animated gradient/tech visuals",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Ensure mobile-first responsiveness, smooth scrolling, subtle animations, fast loading performance, and SEO-friendly structure",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Webquix",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

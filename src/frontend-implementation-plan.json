@@ -1,0 +1,417 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Webquix premium-tech agency portfolio site (landing + case studies + contact)",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Implement a consistent premium-tech dark visual system (colors, typography, hierarchy) across the site.",
+      "acceptanceCriteria": [
+        "All sections share a consistent theme (colors, spacing, typography) aligned to dark premium tech styling.",
+        "Accent color is used sparingly for CTAs/links/highlights and reads clearly on dark backgrounds.",
+        "Heading and body text hierarchy is visually obvious on desktop and mobile."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/index.css",
+          "operation": "modify",
+          "description": "Update global CSS variables to match the dark navy/black base, white secondary, and electric/gradient-blue accent; ensure body/background defaults, focus states, and contrast align with the premium-tech theme."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme tokens (colors, gradients, shadows, animations as needed) to support the Webquix premium visual system consistently across components."
+        },
+        {
+          "path": "frontend/src/components/layout/SiteLayout.tsx",
+          "operation": "create",
+          "description": "Create a reusable layout wrapper that applies consistent section spacing, max-width container rules, and typography defaults for headings/body across all sections."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Build a one-page landing page with smooth-scroll navigation across the required sections in order.",
+      "acceptanceCriteria": [
+        "A single landing page renders all requested sections in the specified order.",
+        "Primary navigation (or section links) scrolls smoothly to section anchors.",
+        "Layout is mobile-first and remains readable and usable at common breakpoints."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Add a src-level CSS entry that imports the existing Tailwind/global styles and enables global smooth scrolling (e.g., via CSS scroll behavior) used by section navigation."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the app shell with routing (landing + case study routes) and wire in the landing page as the primary view."
+        },
+        {
+          "path": "frontend/src/pages/LandingPage.tsx",
+          "operation": "create",
+          "description": "Implement the single-page landing layout rendering sections in this exact order: Hero, Trust, Services, Featured Projects, Why Webquix, Testimonials, CTA, Contact, Footer."
+        },
+        {
+          "path": "frontend/src/components/navigation/TopNav.tsx",
+          "operation": "create",
+          "description": "Add a primary navigation component with links to section anchors and smooth-scroll behavior (including mobile-friendly menu behavior)."
+        },
+        {
+          "path": "frontend/src/utils/scrollToSection.ts",
+          "operation": "create",
+          "description": "Add a small utility for consistent smooth scrolling to section IDs (including offset handling if a sticky header is used)."
+        },
+        {
+          "path": "frontend/src/main.tsx",
+          "operation": "modify",
+          "description": "Ensure the app imports the correct global stylesheet entry (keep './index.css' working by adding/using frontend/src/index.css) and renders the new App component."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Create the above-the-fold Hero with exact copy, two CTAs, and a subtle animated premium-tech background.",
+      "acceptanceCriteria": [
+        "Hero displays the exact headline and subheadline text.",
+        "Primary CTA scrolls to the Featured Projects section; secondary CTA scrolls to the Contact section (or opens contact form).",
+        "Hero background includes a subtle animation and does not harm text contrast/accessibility."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/HeroSection.tsx",
+          "operation": "create",
+          "description": "Build the Hero section with the exact headline/subheadline and two CTAs labeled \"View Our Work\" and \"Get Free Consultation\"; use shadcn-ui (e.g., Button) for premium CTA styling. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/LandingPage.tsx",
+          "operation": "modify",
+          "description": "Wire the Hero section into the landing page and connect CTAs to smooth-scroll targets (Featured Projects and Contact section IDs)."
+        },
+        {
+          "path": "frontend/public/assets/generated/webquix-hero-bg.dim_2400x1350.png",
+          "operation": "create",
+          "description": "Add the generated Hero abstract premium-tech background image asset and ensure it is committed at this exact path for static usage."
+        },
+        {
+          "path": "frontend/src/components/sections/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Reference frontend/public/assets/generated/webquix-hero-bg.dim_2400x1350.png as the Hero background layer, combined with a subtle CSS animation/overlay while preserving text contrast/accessibility."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Add a Trust section with exact line and a responsive row/grid of placeholder logos.",
+      "acceptanceCriteria": [
+        "Trust line matches the provided text exactly.",
+        "At least 5 placeholder logos render consistently and responsively (wrap on small screens)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/webquix-trust-logos.dim_1600x320.png",
+          "operation": "create",
+          "description": "Add the generated trust logo marks image asset and ensure it is committed at this exact path for static usage."
+        },
+        {
+          "path": "frontend/src/components/sections/TrustSection.tsx",
+          "operation": "create",
+          "description": "Implement the Trust section with the exact line \"Trusted by startups, creators, and growing businesses\" and render at least 5 minimal placeholder logos by slicing/positioning the provided image (or using repeated marks) responsively."
+        },
+        {
+          "path": "frontend/src/pages/LandingPage.tsx",
+          "operation": "modify",
+          "description": "Wire the Trust section into the landing page in the correct order beneath Hero."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Implement Services section with exactly 6 icon service cards and short descriptions.",
+      "acceptanceCriteria": [
+        "Six distinct service cards render with icons and readable descriptions.",
+        "Services layout is responsive (2–3 columns on desktop, 1 column on mobile)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/ServicesSection.tsx",
+          "operation": "create",
+          "description": "Create Services section rendering exactly 6 service cards with icons and short descriptions; use shadcn-ui Card for consistent premium card styling. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/LandingPage.tsx",
+          "operation": "modify",
+          "description": "Wire the Services section into the landing page in the required order."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Create Featured Projects grid (5–6 cards) with required fields and route navigation to case study pages.",
+      "acceptanceCriteria": [
+        "Portfolio grid displays 5–6 items with the required fields visible.",
+        "Any demo item includes a prominent \"Concept Project\" label.",
+        "Clicking a project navigates to a stable route (e.g., /case-studies/:slug) that loads the correct content."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/content/caseStudies.ts",
+          "operation": "create",
+          "description": "Add a static data source for 5–6 projects including slug, name, industry, result-focused summary, and a flag/label for \"Concept Project\" where applicable."
+        },
+        {
+          "path": "frontend/src/components/sections/FeaturedProjectsSection.tsx",
+          "operation": "create",
+          "description": "Build the Featured Projects section with a responsive grid of 5–6 project cards showing project name, industry, result-focused description, and a clear \"Concept Project\" label for demo items; use shadcn-ui Card/Badge where appropriate. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/LandingPage.tsx",
+          "operation": "modify",
+          "description": "Wire Featured Projects into the landing page and ensure the section has a stable ID used by Hero CTA (\"View Our Work\")."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Register the case study route (e.g., /case-studies/:slug) and ensure clicking a project card navigates to the correct case study view."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Implement a reusable Case Study page template with required sections and mockup imagery.",
+      "acceptanceCriteria": [
+        "Each case study page renders all required sections with clear headings and spacing.",
+        "Desktop and mobile mockup imagery is shown on the page (placeholder images are acceptable).",
+        "Navigating directly to a case study route works (no reliance on prior page state)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/webquix-mockup-desktop.dim_1600x1000.png",
+          "operation": "create",
+          "description": "Add the generated desktop mockup image asset and ensure it is committed at this exact path for static usage."
+        },
+        {
+          "path": "frontend/public/assets/generated/webquix-mockup-mobile.dim_900x1600.png",
+          "operation": "create",
+          "description": "Add the generated mobile mockup image asset and ensure it is committed at this exact path for static usage."
+        },
+        {
+          "path": "frontend/src/pages/CaseStudyPage.tsx",
+          "operation": "create",
+          "description": "Create a reusable case study page template that loads content by slug, renders: Project overview, Client problem, Webquix solution, Key features, Outcome/results, and shows both desktop & mobile mockups using the generated assets."
+        },
+        {
+          "path": "frontend/src/content/caseStudies.ts",
+          "operation": "modify",
+          "description": "Expand case study content to include all required template sections (overview/problem/solution/features/outcomes) and link to the generated mockup images where needed."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire CaseStudyPage into routing so direct navigation to a case study URL loads the correct content by slug."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Add a 'Why Webquix' section with the five required highlights.",
+      "acceptanceCriteria": [
+        "All five highlights appear as distinct items (cards or bullets) and are easy to scan.",
+        "Section is responsive and consistent with the site’s premium visual system."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/WhyWebquixSection.tsx",
+          "operation": "create",
+          "description": "Implement the Why Webquix section listing the five highlights as distinct items (e.g., cards or bullets); use shadcn-ui Card for consistent styling. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/LandingPage.tsx",
+          "operation": "modify",
+          "description": "Wire Why Webquix into the landing page in the required order."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Add a Testimonials section with clean testimonial cards and realistic placeholders.",
+      "acceptanceCriteria": [
+        "At least 3 testimonial cards render with name/role/company placeholders and testimonial text.",
+        "Cards are readable on mobile and align with the overall style."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/TestimonialsSection.tsx",
+          "operation": "create",
+          "description": "Create Testimonials section with at least 3 clean testimonial cards (name/role/company + testimonial text); use shadcn-ui Card for consistent look. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/LandingPage.tsx",
+          "operation": "modify",
+          "description": "Wire Testimonials into the landing page in the required order."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Add CTA section with exact headline and button that routes/scrolls to the contact form.",
+      "acceptanceCriteria": [
+        "CTA headline and button label match the provided text exactly.",
+        "CTA button takes the user to the Contact section reliably (scroll or navigation)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/CtaSection.tsx",
+          "operation": "create",
+          "description": "Implement the CTA section with the exact headline and a button labeled \"Book a Free Strategy Call\"; use shadcn-ui Button for consistent CTA styling. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/LandingPage.tsx",
+          "operation": "modify",
+          "description": "Wire CTA section into the landing page and connect its button to smooth-scroll to the Contact section."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Implement Contact section with form fields, basic validation, Email/WhatsApp CTAs, and location text.",
+      "acceptanceCriteria": [
+        "Form includes all specified fields with basic client-side validation (required fields, email format).",
+        "Email CTA and WhatsApp CTA are visible and usable (links/buttons).",
+        "Location text mentions India and remote services worldwide."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/ContactSection.tsx",
+          "operation": "create",
+          "description": "Build the Contact section containing the form fields Name, Email, Project Type, Message with basic client-side validation; include Email and WhatsApp CTAs; display location as India and note remote services worldwide. Use shadcn-ui form inputs (e.g., Input/Textarea/Select/Button) for premium UI. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/LandingPage.tsx",
+          "operation": "modify",
+          "description": "Wire the Contact section into the landing page and ensure it has a stable section ID used by Hero and CTA buttons."
+        }
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "summary": "Wire Contact form submission to backend canister and show success/error UI feedback.",
+      "acceptanceCriteria": [
+        "Submitting the form persists a new contact submission in the backend and returns a success response.",
+        "Frontend shows a success message and clears the form on success; shows a non-crashing error message on failure.",
+        "Backend exposes a query method to retrieve stored submissions (for future admin use), without requiring any admin UI now."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useSubmitContactForm.ts",
+          "operation": "create",
+          "description": "Create a React Query mutation hook that uses useActor() and calls the backend submitContactForm(name, email, projectType, message), returning a success/failure result for UI handling."
+        },
+        {
+          "path": "frontend/src/components/sections/ContactSection.tsx",
+          "operation": "modify",
+          "description": "Connect the contact form to the submit mutation; on success clear fields and show a success message; on error show a safe inline error state without crashing (no admin UI; no third-party messaging). Use shadcn-ui Alert/Toast patterns if available. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "summary": "Add a responsive Footer with brand description, quick links, services list, and social icons.",
+      "acceptanceCriteria": [
+        "Footer displays all required groups (description, quick links, services, social icons).",
+        "Footer layout is responsive and maintains contrast on dark theme."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/FooterSection.tsx",
+          "operation": "create",
+          "description": "Create a Footer section containing short Webquix brand description, quick links (section anchors + case studies link), services list, and social media icons (as inline SVG/icon components)."
+        },
+        {
+          "path": "frontend/src/pages/LandingPage.tsx",
+          "operation": "modify",
+          "description": "Wire Footer into the landing page as the final section after Contact."
+        }
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "summary": "Apply site-wide responsiveness, subtle animations, smooth scrolling, performance awareness, and semantic SEO structure.",
+      "acceptanceCriteria": [
+        "Semantic tags/headings are used appropriately (single H1, logical H2/H3 per section).",
+        "Animations are subtle and do not block interaction or cause layout shifts.",
+        "Page scores well on basic Lighthouse best practices (no obvious oversized assets or blocking render issues from avoidable code)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useRevealOnScroll.ts",
+          "operation": "create",
+          "description": "Add a lightweight IntersectionObserver-based hook to apply subtle reveal animations to sections/cards without layout shift."
+        },
+        {
+          "path": "frontend/src/pages/LandingPage.tsx",
+          "operation": "modify",
+          "description": "Ensure semantic structure (single H1 in Hero; H2 per section), apply responsive layout patterns, and use the reveal-on-scroll hook for subtle non-blocking animations."
+        },
+        {
+          "path": "frontend/src/pages/CaseStudyPage.tsx",
+          "operation": "modify",
+          "description": "Ensure case study pages use semantic headings and responsive layout; keep imagery optimized by referencing static generated assets directly."
+        },
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Improve basic SEO-friendly metadata structure (title already present; add minimal description/meta tags as appropriate) while keeping content in English."
+        }
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "summary": "Add and render the required generated static images for Hero, Trust logos, and Case Study mockups.",
+      "acceptanceCriteria": [
+        "All generated assets are committed under frontend/public/assets/generated and referenced directly by the frontend.",
+        "Hero uses the generated background image (in addition to any CSS animation/overlay).",
+        "Trust section uses the generated logo placeholders.",
+        "Case study pages display the generated desktop and mobile mockup images."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/webquix-hero-bg.dim_2400x1350.png",
+          "operation": "create",
+          "description": "Ensure the generated asset exists at frontend/public/assets/generated/webquix-hero-bg.dim_2400x1350.png for direct frontend reference."
+        },
+        {
+          "path": "frontend/public/assets/generated/webquix-trust-logos.dim_1600x320.png",
+          "operation": "create",
+          "description": "Ensure the generated asset exists at frontend/public/assets/generated/webquix-trust-logos.dim_1600x320.png for direct frontend reference."
+        },
+        {
+          "path": "frontend/public/assets/generated/webquix-mockup-desktop.dim_1600x1000.png",
+          "operation": "create",
+          "description": "Ensure the generated asset exists at frontend/public/assets/generated/webquix-mockup-desktop.dim_1600x1000.png for direct frontend reference."
+        },
+        {
+          "path": "frontend/public/assets/generated/webquix-mockup-mobile.dim_900x1600.png",
+          "operation": "create",
+          "description": "Ensure the generated asset exists at frontend/public/assets/generated/webquix-mockup-mobile.dim_900x1600.png for direct frontend reference."
+        },
+        {
+          "path": "frontend/src/components/sections/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Confirm Hero renders frontend/public/assets/generated/webquix-hero-bg.dim_2400x1350.png as a background visual with a subtle animation overlay."
+        },
+        {
+          "path": "frontend/src/components/sections/TrustSection.tsx",
+          "operation": "modify",
+          "description": "Confirm Trust section renders logo placeholders based on frontend/public/assets/generated/webquix-trust-logos.dim_1600x320.png and remains responsive."
+        },
+        {
+          "path": "frontend/src/pages/CaseStudyPage.tsx",
+          "operation": "modify",
+          "description": "Confirm case study pages display frontend/public/assets/generated/webquix-mockup-desktop.dim_1600x1000.png and frontend/public/assets/generated/webquix-mockup-mobile.dim_900x1600.png as the desktop & mobile mockups."
+        }
+      ]
+    }
+  ]
+}

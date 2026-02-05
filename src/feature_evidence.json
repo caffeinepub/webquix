@@ -1,0 +1,314 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-implement-a-modern-premium-tech-visual-system-for-the-webquix-website-using-a-dark-navy-black-base-white-secondary-and-an-electric-blue-or-gradient-blue-accent-apply-bold-modern-sans-serif-headings-readable-body-text-and-strong-typographic-hierarchy-consistently-across-all-sections",
+      "featureTitle": "Implement a modern, premium-tech visual system for the Webquix website using a dark navy/black base, white secondary, and an electric blue (or gradient blue) accent; apply bold modern sans-serif headings, readable body text, and strong typographic hierarchy consistently across all sections.",
+      "files": [
+        "frontend/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-the-one-page-landing-layout-with-smooth-scroll-navigation-between-sections-in-this-order-hero-trust-services-featured-projects-why-webquix-testimonials-cta-contact-footer",
+      "featureTitle": "Build the one-page landing layout with smooth-scroll navigation between sections in this order: Hero, Trust, Services, Featured Projects, Why Webquix, Testimonials, CTA, Contact, Footer.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/index.css",
+        "frontend/src/main.tsx",
+        "frontend/src/pages/LandingPage.tsx",
+        "frontend/src/utils/scrollToSection.ts"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-the-hero-section-above-the-fold-with-the-exact-headline-and-subheadline-provided-two-cta-buttons-labeled-view-our-work-and-get-free-consultation-and-a-subtle-animated-gradient-or-abstract-tech-background",
+      "featureTitle": "Create the Hero section above the fold with the exact headline and subheadline provided, two CTA buttons labeled \"View Our Work\" and \"Get Free Consultation\", and a subtle animated gradient or abstract tech background.",
+      "files": [
+        "frontend/src/components/sections/HeroSection.tsx",
+        "frontend/src/pages/LandingPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-trust-section-with-the-exact-line-trusted-by-startups-creators-and-growing-businesses-and-display-a-row-grid-of-minimal-placeholder-logos-abstract-marks",
+      "featureTitle": "Add a Trust section with the exact line \"Trusted by startups, creators, and growing businesses\" and display a row/grid of minimal placeholder logos (abstract marks).",
+      "files": [
+        "frontend/src/components/sections/TrustSection.tsx",
+        "frontend/src/pages/LandingPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-the-services-section-containing-exactly-6-service-cards-with-an-icon-and-a-short-description-for-each-website-development-seo-optimization-digital-marketing-social-media-marketing-ui-ux-design-website-maintenance-support",
+      "featureTitle": "Implement the Services section containing exactly 6 service cards with an icon and a short description for each: Website Development, SEO Optimization, Digital Marketing, Social Media Marketing, UI/UX Design, Website Maintenance & Support.",
+      "files": [
+        "frontend/src/components/sections/ServicesSection.tsx",
+        "frontend/src/pages/LandingPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-featured-projects-portfolio-section-with-a-grid-of-5-6-project-cards-each-card-must-show-project-name-industry-and-a-result-focused-description-demo-projects-must-be-clearly-labeled-concept-project-clicking-a-card-must-route-to-a-detailed-case-study-page-for-that-project",
+      "featureTitle": "Create a Featured Projects / Portfolio section with a grid of 5–6 project cards. Each card must show project name, industry, and a result-focused description; demo projects must be clearly labeled \"Concept Project\". Clicking a card must route to a detailed case study page for that project.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/sections/FeaturedProjectsSection.tsx",
+        "frontend/src/content/caseStudies.ts",
+        "frontend/src/pages/LandingPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-reusable-case-study-page-template-that-includes-project-overview-client-problem-webquix-solution-key-features-outcome-results-business-focused-and-desktop-mobile-mockups",
+      "featureTitle": "Implement a reusable Case Study page template that includes: Project overview, Client problem, Webquix solution, Key features, Outcome/results (business-focused), and desktop & mobile mockups.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/content/caseStudies.ts",
+        "frontend/src/pages/CaseStudyPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-why-webquix-section-that-highlights-business-first-approach-clean-fast-websites-seo-ready-structure-transparent-communication-and-long-term-growth-mindset",
+      "featureTitle": "Add a \"Why Webquix\" section that highlights: Business-first approach, Clean & fast websites, SEO-ready structure, Transparent communication, and Long-term growth mindset.",
+      "files": [
+        "frontend/src/components/sections/WhyWebquixSection.tsx",
+        "frontend/src/pages/LandingPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-testimonials-section-with-clean-testimonial-cards-using-realistic-placeholder-testimonials",
+      "featureTitle": "Add a Testimonials section with clean testimonial cards using realistic placeholder testimonials.",
+      "files": [
+        "frontend/src/components/sections/TestimonialsSection.tsx",
+        "frontend/src/pages/LandingPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-call-to-action-section-with-the-exact-headline-let-s-build-something-that-works-for-your-business-and-a-cta-button-labeled-book-a-free-strategy-call-that-routes-scrolls-to-the-contact-form",
+      "featureTitle": "Add a Call To Action section with the exact headline \"Let’s Build Something That Works for Your Business\" and a CTA button labeled \"Book a Free Strategy Call\" that routes/scrolls to the contact form.",
+      "files": [
+        "frontend/src/components/sections/CtaSection.tsx",
+        "frontend/src/pages/LandingPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-the-contact-section-with-a-simple-form-containing-fields-name-email-project-type-and-message-include-an-email-cta-and-a-whatsapp-cta-display-location-as-india-and-indicate-remote-services-worldwide",
+      "featureTitle": "Implement the Contact section with a simple form containing fields Name, Email, Project Type, and Message; include an Email CTA and a WhatsApp CTA; display location as India and indicate remote services worldwide.",
+      "files": [
+        "frontend/src/components/sections/ContactSection.tsx",
+        "frontend/src/pages/LandingPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-wire-the-contact-form-submission-to-the-backend-canister-to-store-contact-submissions-name-email-project-type-message-timestamp-and-return-a-success-error-response-to-the-frontend",
+      "featureTitle": "Wire the Contact form submission to the backend canister to store contact submissions (Name, Email, Project Type, Message, timestamp) and return a success/error response to the frontend.",
+      "files": [
+        "frontend/src/components/sections/ContactSection.tsx",
+        "frontend/src/hooks/useSubmitContactForm.ts"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-footer-containing-short-webquix-brand-description-quick-links-services-list-and-social-media-icons",
+      "featureTitle": "Add a Footer containing: short Webquix brand description, quick links, services list, and social media icons.",
+      "files": [
+        "frontend/src/components/sections/FooterSection.tsx",
+        "frontend/src/pages/LandingPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-13"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-site-wide-design-requirements-fully-responsive-mobile-first-subtle-animations-e-g-section-reveal-hover-states-smooth-scrolling-fast-loading-and-seo-friendly-semantic-structure",
+      "featureTitle": "Apply site-wide design requirements: fully responsive (mobile-first), subtle animations (e.g., section reveal/hover states), smooth scrolling, fast loading, and SEO-friendly semantic structure.",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/hooks/useRevealOnScroll.ts",
+        "frontend/src/pages/CaseStudyPage.tsx",
+        "frontend/src/pages/LandingPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-14"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-and-render-the-required-generated-static-images-hero-abstract-background-trust-logos-and-device-mockups-from-frontend-public-assets-generated-and-use-them-in-the-hero-trust-and-case-study-pages-respectively",
+      "featureTitle": "Add and render the required generated static images (hero abstract background, trust logos, and device mockups) from frontend/public/assets/generated and use them in the Hero, Trust, and Case Study pages respectively.",
+      "files": [
+        "frontend/src/components/sections/HeroSection.tsx",
+        "frontend/src/components/sections/TrustSection.tsx",
+        "frontend/src/pages/CaseStudyPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-15"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

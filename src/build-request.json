@@ -1,0 +1,303 @@
+{
+  "kind": "build_request",
+  "title": "Webquix premium-tech agency portfolio site (landing page + portfolio + case studies + contact)",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Implement a modern, premium-tech visual system for the Webquix website using a dark navy/black base, white secondary, and an electric blue (or gradient blue) accent; apply bold modern sans-serif headings, readable body text, and strong typographic hierarchy consistently across all sections.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Brand Personality:\n- Professional, premium, confident\n- Startup-friendly but enterprise-ready\n- Clean, minimal, conversion-focused\n\nColor Theme:\n- Primary: Dark navy / black\n- Secondary: White\n- Accent: Electric blue or gradient blue\n\nTypography:\n- Bold, modern sans-serif headings\n- Clean, readable body text\n- Strong hierarchy"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All sections share a consistent theme (colors, spacing, typography) aligned to dark premium tech styling.",
+        "Accent color is used sparingly for CTAs/links/highlights and reads clearly on dark backgrounds.",
+        "Heading and body text hierarchy is visually obvious on desktop and mobile."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Build the one-page landing layout with smooth-scroll navigation between sections in this order: Hero, Trust, Services, Featured Projects, Why Webquix, Testimonials, CTA, Contact, Footer.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Website Structure:\n\n1. Hero Section (Above the Fold)...\n2. Trust Section...\n3. Services Section...\n4. Featured Projects / Portfolio Section...\n6. Why Webquix Section...\n7. Testimonials Section...\n8. Call To Action Section...\n9. Contact Section...\n10. Footer"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A single landing page renders all requested sections in the specified order.",
+        "Primary navigation (or section links) scrolls smoothly to section anchors.",
+        "Layout is mobile-first and remains readable and usable at common breakpoints."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create the Hero section above the fold with the exact headline and subheadline provided, two CTA buttons labeled \"View Our Work\" and \"Get Free Consultation\", and a subtle animated gradient or abstract tech background.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "1. Hero Section (Above the Fold)\n- Headline: \"We Build Websites That Grow Your Business\"\n- Subheadline: \"Webquix is a full-service digital agency delivering websites, SEO, and marketing that convert visitors into customers.\"\n- Primary CTA Button: \"View Our Work\"\n- Secondary CTA Button: \"Get Free Consultation\"\n- Background: Subtle animated gradient or abstract tech visuals"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero displays the exact headline and subheadline text.",
+        "Primary CTA scrolls to the Featured Projects section; secondary CTA scrolls to the Contact section (or opens contact form).",
+        "Hero background includes a subtle animation and does not harm text contrast/accessibility."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Add a Trust section with the exact line \"Trusted by startups, creators, and growing businesses\" and display a row/grid of minimal placeholder logos (abstract marks).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "2. Trust Section\n- Short line: \"Trusted by startups, creators, and growing businesses\"\n- Display logos or placeholders (can be minimal or abstract)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Trust line matches the provided text exactly.",
+        "At least 5 placeholder logos render consistently and responsively (wrap on small screens)."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Implement the Services section containing exactly 6 service cards with an icon and a short description for each: Website Development, SEO Optimization, Digital Marketing, Social Media Marketing, UI/UX Design, Website Maintenance & Support.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "3. Services Section\nCreate 6 service cards with icons and short descriptions:\n- Website Development (business, portfolio, e-commerce, landing pages)\n- SEO Optimization (on-page, technical, local SEO)\n- Digital Marketing (lead & performance focused)\n- Social Media Marketing (branding & growth)\n- UI/UX Design (conversion-driven interfaces)\n- Website Maintenance & Support"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Six distinct service cards render with icons and readable descriptions.",
+        "Services layout is responsive (2–3 columns on desktop, 1 column on mobile)."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create a Featured Projects / Portfolio section with a grid of 5–6 project cards. Each card must show project name, industry, and a result-focused description; demo projects must be clearly labeled \"Concept Project\". Clicking a card must route to a detailed case study page for that project.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "4. Featured Projects / Portfolio Section\n- Grid layout with 5–6 project cards\n- Each card shows:\n  - Project name\n  - Industry\n  - Short result-focused description\n- On click → open detailed case study page\n- Clearly label demo projects as \"Concept Project\""
+        ]
+      },
+      "acceptanceCriteria": [
+        "Portfolio grid displays 5–6 items with the required fields visible.",
+        "Any demo item includes a prominent \"Concept Project\" label.",
+        "Clicking a project navigates to a stable route (e.g., /case-studies/:slug) that loads the correct content."
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Implement a reusable Case Study page template that includes: Project overview, Client problem, Webquix solution, Key features, Outcome/results (business-focused), and desktop & mobile mockups.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "5. Case Study Page Template\nInclude:\n- Project overview\n- Client problem\n- Webquix solution\n- Key features\n- Outcome / results (business-focused)\n- Desktop & mobile mockups"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Each case study page renders all required sections with clear headings and spacing.",
+        "Desktop and mobile mockup imagery is shown on the page (placeholder images are acceptable).",
+        "Navigating directly to a case study route works (no reliance on prior page state)."
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Add a \"Why Webquix\" section that highlights: Business-first approach, Clean & fast websites, SEO-ready structure, Transparent communication, and Long-term growth mindset.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "6. Why Webquix Section\nHighlight:\n- Business-first approach\n- Clean & fast websites\n- SEO-ready structure\n- Transparent communication\n- Long-term growth mindset"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All five highlights appear as distinct items (cards or bullets) and are easy to scan.",
+        "Section is responsive and consistent with the site’s premium visual system."
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Add a Testimonials section with clean testimonial cards using realistic placeholder testimonials.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "7. Testimonials Section\n- Clean testimonial cards\n- Use realistic placeholder testimonials"
+        ]
+      },
+      "acceptanceCriteria": [
+        "At least 3 testimonial cards render with name/role/company placeholders and testimonial text.",
+        "Cards are readable on mobile and align with the overall style."
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Add a Call To Action section with the exact headline \"Let’s Build Something That Works for Your Business\" and a CTA button labeled \"Book a Free Strategy Call\" that routes/scrolls to the contact form.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "8. Call To Action Section\n- Headline: \"Let’s Build Something That Works for Your Business\"\n- CTA Button: \"Book a Free Strategy Call\""
+        ]
+      },
+      "acceptanceCriteria": [
+        "CTA headline and button label match the provided text exactly.",
+        "CTA button takes the user to the Contact section reliably (scroll or navigation)."
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Implement the Contact section with a simple form containing fields Name, Email, Project Type, and Message; include an Email CTA and a WhatsApp CTA; display location as India and indicate remote services worldwide.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "9. Contact Section\n- Simple contact form (Name, Email, Project Type, Message)\n- Email and WhatsApp CTA\n- Location: India (Remote services worldwide)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form includes all specified fields with basic client-side validation (required fields, email format).",
+        "Email CTA and WhatsApp CTA are visible and usable (links/buttons).",
+        "Location text mentions India and remote services worldwide."
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Wire the Contact form submission to the backend canister to store contact submissions (Name, Email, Project Type, Message, timestamp) and return a success/error response to the frontend.",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "9. Contact Section\n- Simple contact form (Name, Email, Project Type, Message)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Submitting the form persists a new contact submission in the backend and returns a success response.",
+        "Frontend shows a success message and clears the form on success; shows a non-crashing error message on failure.",
+        "Backend exposes a query method to retrieve stored submissions (for future admin use), without requiring any admin UI now."
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "text": "Add a Footer containing: short Webquix brand description, quick links, services list, and social media icons.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "10. Footer\n- Short brand description\n- Quick links\n- Services list\n- Social media icons"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Footer displays all required groups (description, quick links, services, social icons).",
+        "Footer layout is responsive and maintains contrast on dark theme."
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "text": "Apply site-wide design requirements: fully responsive (mobile-first), subtle animations (e.g., section reveal/hover states), smooth scrolling, fast loading, and SEO-friendly semantic structure.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Design Requirements:\n- Fully responsive (mobile-first)\n- Smooth scroll and subtle animations\n- Fast loading\n- SEO-friendly structure\n- Professional agency-level polish"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Semantic tags/headings are used appropriately (single H1, logical H2/H3 per section).",
+        "Animations are subtle and do not block interaction or cause layout shifts.",
+        "Page scores well on basic Lighthouse best practices (no obvious oversized assets or blocking render issues from avoidable code)."
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "text": "Add and render the required generated static images (hero abstract background, trust logos, and device mockups) from frontend/public/assets/generated and use them in the Hero, Trust, and Case Study pages respectively.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Background: Subtle animated gradient or abstract tech visuals",
+          "Display logos or placeholders (can be minimal or abstract)",
+          "Desktop & mobile mockups"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All generated assets are committed under frontend/public/assets/generated and referenced directly by the frontend.",
+        "Hero uses the generated background image (in addition to any CSS animation/overlay).",
+        "Trust section uses the generated logo placeholders.",
+        "Case study pages display the generated desktop and mobile mockup images."
+      ]
+    }
+  ],
+  "constraints": [
+    "Use English for all user-facing text.",
+    "Frontend must not modify files in frontend/immutablePaths (compose existing hooks/components instead).",
+    "Backend must remain a single Motoko actor in backend/main.mo; only introduce migration.mo if state schema upgrades become necessary."
+  ],
+  "nonGoals": [
+    "Implementing real email sending or WhatsApp messaging via third-party services (only CTAs/links and stored submissions are in scope).",
+    "Building an authenticated admin dashboard to view contact submissions (backend retrieval method is allowed, but no admin UI is required now).",
+    "Integrating third-party CMS/blog or external databases."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Abstract premium-tech hero background with dark navy/black base and electric-blue gradient accents (webquix-hero-bg.dim_2400x1350.png)",
+      "Set of 6 minimal abstract monochrome brand-like logo marks on transparent background (webquix-trust-logos.dim_1600x320.png)",
+      "Desktop website mockup frame on dark background (webquix-mockup-desktop.dim_1600x1000.png)",
+      "Mobile phone website mockup frame on dark background (webquix-mockup-mobile.dim_900x1600.png)"
+    ],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

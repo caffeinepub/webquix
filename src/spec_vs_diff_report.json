@@ -1,0 +1,98 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-05T17:01:07.243Z",
+  "summary": "Diff adds a landing page with the requested section order, portfolio-to-case-study routing, contact form submission hook, and a Motoko backend that stores contact submissions and exposes an admin-only query. However, some requested content/structure cannot be confirmed from truncated diffs, and there are notable unrequested additions (Internet Identity + access control/user profiles). Also, the Case Study template appears to be missing the required outcome/results section (or at least it’s not evidenced in the visible diff).",
+  "missing_requirements": [
+    {
+      "id": "REQ-6",
+      "requirement": "Featured Projects / Portfolio section must display a grid of 5–6 project cards.",
+      "reason": "The portfolio renders from `caseStudies`, but the `caseStudies` content file is truncated and only shows 3 items in the visible portion, so 5–6 items is not evidenced.",
+      "evidence": [
+        "frontend/src/components/sections/FeaturedProjectsSection.tsx",
+        "frontend/src/content/caseStudies.ts (truncated)"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "requirement": "Case Study page template must include Outcome/results (business-focused).",
+      "reason": "The visible CaseStudyPage shows overview/problem/solution/features/mockups, but does not show an Outcome/Results section; file is truncated right after mockups, so the required Outcome/results content is not evidenced.",
+      "evidence": [
+        "frontend/src/pages/CaseStudyPage.tsx (truncated)"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "requirement": "Contact section must include an Email CTA and a WhatsApp CTA; display location as India and indicate remote services worldwide.",
+      "reason": "ContactSection file is truncated; in the visible portion, only the form fields are shown. Email/WhatsApp CTAs and location copy are not evidenced in the provided diff summary.",
+      "evidence": [
+        "frontend/src/components/sections/ContactSection.tsx (truncated)"
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "requirement": "All generated assets are committed under frontend/public/assets/generated and referenced directly by the frontend.",
+      "reason": "Frontend references the required assets by path, but the actual committed image files are not shown in the LLM-readable diff (they may be among omitted added files). This requirement is therefore not evidenced.",
+      "evidence": [
+        "frontend/src/components/sections/HeroSection.tsx",
+        "frontend/src/components/sections/TrustSection.tsx",
+        "frontend/src/pages/CaseStudyPage.tsx (truncated)"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Internet Identity authentication provider/hook added to the app runtime.",
+      "reason": "BuildRequest does not request any authentication; it explicitly states no authenticated admin dashboard is required.",
+      "evidence": [
+        "frontend/src/main.tsx",
+        "frontend/src/hooks/useInternetIdentity.ts (truncated)"
+      ]
+    },
+    {
+      "description": "Backend access-control/authorization system with admin permissions and secret initialization, plus user profile management APIs.",
+      "reason": "BuildRequest only requires storing contact submissions and exposing a retrieval query method; it does not request user profiles or an authorization framework.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    },
+    {
+      "description": "Frontend actor initialization logic that attempts to initialize backend access control with a secret URL parameter (`caffeineAdminToken`).",
+      "reason": "Not requested; BuildRequest does not specify secret-token-based admin initialization or URL-parameter secrets.",
+      "evidence": [
+        "frontend/src/hooks/useActor.ts"
+      ]
+    }
+  ],
+  "confidence": 0.68,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/sections/ContactSection.tsx",
+    "frontend/src/components/sections/CtaSection.tsx",
+    "frontend/src/components/sections/FeaturedProjectsSection.tsx",
+    "frontend/src/components/sections/FooterSection.tsx",
+    "frontend/src/components/sections/HeroSection.tsx",
+    "frontend/src/components/sections/ServicesSection.tsx",
+    "frontend/src/components/sections/TestimonialsSection.tsx",
+    "frontend/src/components/sections/TrustSection.tsx",
+    "frontend/src/components/sections/WhyWebquixSection.tsx",
+    "frontend/src/content/caseStudies.ts",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useRevealOnScroll.ts",
+    "frontend/src/hooks/useSubmitContactForm.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/CaseStudyPage.tsx",
+    "frontend/src/pages/LandingPage.tsx",
+    "frontend/src/utils/scrollToSection.ts",
+    "frontend/src/utils/urlParams.ts",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}
